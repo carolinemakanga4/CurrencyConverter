@@ -1,0 +1,23 @@
+{
+  "name": "currency-converter",
+  "version": "1.0.0",
+  "description": "A modern, responsive currency converter web application with real-time exchange rates",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "currency",
+    "converter",
+    "exchange",
+    "rates",
+    "web",
+    "app"
+  ],
+  "author": "Currency Converter Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+} 
